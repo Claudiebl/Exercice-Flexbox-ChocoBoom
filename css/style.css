@@ -36,18 +36,19 @@ nav{
   flex-flow: row nowrap;
   width: 100%;
   justify-content: center;
-  background-color: #5A3E31;
   align-items: center;
+  background-color: #5A3E31;
 }
 
 a{
   text-decoration: none;
   color: #FBFDFA;
   padding: 20px;
+  transition: background-color 0.6s;
 }
 
 a:hover{
-  background-color: #92796B;
+  background-color:#a79189;
 }
 
 main{
